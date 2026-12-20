@@ -1,0 +1,17 @@
+body {
+  background-color: purple;
+}
+
+h1 {
+  color: red;
+}
+
+.services {
+  background-color: red;
+  width: 280px; /*Changes Width*/
+  padding: 5px; /*pushes text away from box*/
+  margin: 10px; /*Create space by pushing everything outsiide it from itself*/
+  text-align: center; /*Align text in the center*/
+  border: 5px solid brown; /*Adds a border around */
+  border-radius: 25px; /*Make square edges round */
+}

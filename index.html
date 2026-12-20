@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="styles.css" />
+    <title>fufu is one me</title>
+  </head>
+  <body>
+    <h1>Tundes Bakery</h1>
+    <h2>Fresh Breads</h2>
+    <p>Hot loaves of Bread</p>
+
+    <div class="services-cards">
+      <div class="services hot-bread">
+        <h3 class="chanel">Freshly Baked Bread</h3>
+        <p>Bread tastes best hot</p>
+      </div>
+
+      <div class="services white-bread">
+        <h3>Hot Bread</h3>
+        <p>₦7000</p>
+      </div>
+
+      <div class="services market-square">
+        <h3>Market square bread</h3>
+        <p>₦5000</p>
+      </div>
+    </div>
+
+    <img src="bread.jpg" alt="picture of a bread" width="300" height="200" />
+    <a href="tel:08035134566">Call us today</a>
+    <button onclick="showShopName()">
+      Click here to see the name of my business
+    </button>
+
+    <p id="para-message"></p>
+    <button onclick="showMessage()">Show Message</button>
+
+    <div class="name-row">
+
+      <select  id="products">
+        <option value="7000">Hot Bread- 7,000</option>
+        <option value="18000">White Bread- 18,000</option>
+        <option value="20000">Fried Bread- 19,000</option>
+      </select>
+
+      <input type="number" placeholder="Your quantity here" id="qty" />
+
+      <p id="name"></p>
+
+      <button onclick="calcTotal()" class="button">Get Name</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
